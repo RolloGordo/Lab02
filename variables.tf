@@ -7,3 +7,8 @@ variable "redis_external_port" {
   description = "Puerto externo de Redis"
   type        = map(number)
 }
+
+variable "postgres_external_port" {
+  description = "Puerto externo de PostgreSQL"
+  type        = map(number)
+}
