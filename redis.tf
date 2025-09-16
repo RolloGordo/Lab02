@@ -1,5 +1,5 @@
 resource "docker_network" "persistence_net" {
-  name = "persistence_net"
+  name = "persistence_net_${terraform.workspace}"
 }
 
 resource "docker_container" "redis" {

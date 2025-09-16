@@ -1,5 +1,5 @@
 resource "docker_network" "monitor_net" {
-  name = "monitor_net"
+  name = "monitor_net_${terraform.workspace}"
 }
 
 resource "docker_container" "grafana" {
