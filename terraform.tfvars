@@ -7,13 +7,13 @@ nginx_external_ports = {
 redis_external_port = {
   dev  = 6379
   qa   = 6380
-  prod = 6379
+  prod = 6381
 }
 
 postgres_external_port = {
   dev  = 5432
   qa   = 5433
-  prod = 5432
+  prod = 5434
 }
 
 grafana_external_port = {
