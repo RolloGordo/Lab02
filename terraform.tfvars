@@ -15,3 +15,9 @@ postgres_external_port = {
   qa   = 5433
   prod = 5432
 }
+
+grafana_external_port = {
+  dev  = 3000
+  qa   = 4000
+  prod = 8080
+}

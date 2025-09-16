@@ -12,3 +12,8 @@ variable "postgres_external_port" {
   description = "Puerto externo de PostgreSQL"
   type        = map(number)
 }
+
+variable "grafana_external_port" {
+  description = "Puerto externo de Grafana"
+  type        = map(number)
+}
