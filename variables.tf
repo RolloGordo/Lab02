@@ -1,3 +1,4 @@
-variable "nginx_external_port" {
-  description = "Coloca el puerto de NGINX"
+variable "nginx_external_ports" {
+  description = "Puertos externos para apps NGINX"
+  type        = map(map(number))
 }

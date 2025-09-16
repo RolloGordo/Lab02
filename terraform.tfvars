@@ -1,5 +1,5 @@
-nginx_external_port = {
-  dev  = 3000
-  qa   = 4000
-  prod = 81
+nginx_external_ports = {
+  dev = { app1 = 3001, app2 = 3002, app3 = 3003 }
+  qa  = { app1 = 4001, app2 = 4002, app3 = 4003 }
+  prod = { app1 = 81, app2 = 82, app3 = 83 }
 }
