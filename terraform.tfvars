@@ -3,3 +3,9 @@ nginx_external_ports = {
   qa  = { app1 = 4001, app2 = 4002, app3 = 4003 }
   prod = { app1 = 81, app2 = 82, app3 = 83 }
 }
+
+redis_external_port = {
+  dev  = 6379
+  qa   = 6380
+  prod = 6379
+}
