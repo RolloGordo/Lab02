@@ -16,4 +16,16 @@ variable "postgres_external_port" {
 variable "grafana_external_port" {
   description = "Puerto externo de Grafana"
   type        = map(number)
+  
+}
+
+variable "proxy_external_port" {
+  description = "Puerto externo del proxy NGINX"
+  type        = map(number)
+}
+
+variable "environment" {
+  description = "Entorno de despliegue (dev, test, prod)"
+  type        = string
+  default     = "dev"
 }

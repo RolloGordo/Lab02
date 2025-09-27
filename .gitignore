@@ -1,0 +1,29 @@
+# Archivos de Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Archivos de salida/binaries
+*.zip
+*.tar.gz
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Node/Docker caches (por si acaso)
+node_modules/
+dist/
+bin/
+
+# Archivos de credenciales (por seguridad)
+*.pem
+*.key
+*.env

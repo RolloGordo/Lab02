@@ -21,3 +21,11 @@ grafana_external_port = {
   qa   = 4000
   prod = 8080
 }
+
+proxy_external_port = {
+  dev  = 3001
+  qa   = 4001
+  prod = 5001
+}
+
+environment = "dev"

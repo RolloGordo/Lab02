@@ -10,9 +10,9 @@ resource "docker_container" "app1" {
     name = docker_network.app_net.name
   }
 
-  ports {
-    internal = 80
-    external = var.nginx_external_ports[terraform.workspace]["app1"]
+  volumes {
+    host_path      = abspath("${path.module}/../ansible/files/app1.html")
+    container_path = "/usr/share/nginx/html/index.html"
   }
 }
 
@@ -24,9 +24,9 @@ resource "docker_container" "app2" {
     name = docker_network.app_net.name
   }
 
-  ports {
-    internal = 80
-    external = var.nginx_external_ports[terraform.workspace]["app2"]
+  volumes {
+    host_path      = abspath("${path.module}/../ansible/files/app2.html")
+    container_path = "/usr/share/nginx/html/index.html"
   }
 }
 
@@ -38,8 +38,8 @@ resource "docker_container" "app3" {
     name = docker_network.app_net.name
   }
 
-  ports {
-    internal = 80
-    external = var.nginx_external_ports[terraform.workspace]["app3"]
+  volumes {
+    host_path      = abspath("${path.module}/../ansible/files/app3.html")
+    container_path = "/usr/share/nginx/html/index.html"
   }
 }
